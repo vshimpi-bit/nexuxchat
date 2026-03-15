@@ -1,0 +1,81 @@
+Collecting fastapi==0.104.1 (from -r requirements.txt (line 1))
+  Using cached fastapi-0.104.1-py3-none-any.whl.metadata (24 kB)
+Collecting uvicorn==0.24.0 (from uvicorn[standard]==0.24.0->-r requirements.txt (line 2))
+  Using cached uvicorn-0.24.0-py3-none-any.whl.metadata (6.4 kB)
+Collecting sqlalchemy==2.0.23 (from -r requirements.txt (line 3))
+  Using cached SQLAlchemy-2.0.23-py3-none-any.whl.metadata (9.6 kB)
+Collecting asyncpg==0.29.0 (from -r requirements.txt (line 4))
+  Using cached asyncpg-0.29.0.tar.gz (820 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting alembic==1.12.1 (from -r requirements.txt (line 5))
+  Using cached alembic-1.12.1-py3-none-any.whl.metadata (7.3 kB)
+Collecting python-jose==3.3.0 (from python-jose[cryptography]==3.3.0->-r requirements.txt (line 6))
+  Using cached python_jose-3.3.0-py2.py3-none-any.whl.metadata (5.4 kB)
+Collecting passlib==1.7.4 (from passlib[bcrypt]==1.7.4->-r requirements.txt (line 7))
+  Using cached passlib-1.7.4-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting python-multipart==0.0.6 (from -r requirements.txt (line 8))
+  Using cached python_multipart-0.0.6-py3-none-any.whl.metadata (2.5 kB)
+Collecting redis==5.0.1 (from -r requirements.txt (line 9))
+  Using cached redis-5.0.1-py3-none-any.whl.metadata (8.9 kB)
+Collecting aioredis==2.0.1 (from -r requirements.txt (line 10))
+  Using cached aioredis-2.0.1-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic==2.5.0 (from -r requirements.txt (line 11))
+  Using cached pydantic-2.5.0-py3-none-any.whl.metadata (174 kB)
+Collecting pydantic-settings==2.1.0 (from -r requirements.txt (line 12))
+  Using cached pydantic_settings-2.1.0-py3-none-any.whl.metadata (2.9 kB)
+Collecting python-dotenv==1.0.0 (from -r requirements.txt (line 13))
+  Using cached python_dotenv-1.0.0-py3-none-any.whl.metadata (21 kB)
+Collecting aiofiles==23.2.1 (from -r requirements.txt (line 14))
+  Using cached aiofiles-23.2.1-py3-none-any.whl.metadata (9.7 kB)
+Collecting Pillow==10.1.0 (from -r requirements.txt (line 15))
+  Using cached Pillow-10.1.0.tar.gz (50.8 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Getting requirements to build wheel did not run successfully.
+  exit code: 1
+  
+  [21 lines of output]
+  Traceback (most recent call last):
+    File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 143, in get_requires_for_build_wheel
+      return hook(config_settings)
+    File "C:\Users\Varad Shimpi\AppData\Local\Temp\pip-build-env-n6w3cryw\overlay\Lib\site-packages\setuptools\build_meta.py", line 333, in get_requires_for_build_wheel
+      return self._get_build_requires(config_settings, requirements=[])
+             ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\Varad Shimpi\AppData\Local\Temp\pip-build-env-n6w3cryw\overlay\Lib\site-packages\setuptools\build_meta.py", line 301, in _get_build_requires
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\Varad Shimpi\AppData\Local\Temp\pip-build-env-n6w3cryw\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 30, in <module>
+    File "<string>", line 27, in get_version
+  KeyError: '__version__'
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 25.1.1 -> 26.0.1
+[notice] To update, run: C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Scripts\python.exe -m pip install --upgrade pip
+error: subprocess-exited-with-error
+
+Getting requirements to build wheel did not run successfully.
+exit code: 1
+
+See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.

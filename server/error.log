@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\main.py", line 14, in <module>
+    from routes.users import router as auth_router
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\routes\users.py", line 6, in <module>
+    from models import User
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\models.py", line 107, in <module>
+    class Notification(Base):
+    ...<11 lines>...
+        user: Mapped["User"] = relationship("User", back_populates="notifications")
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\decl_api.py", line 846, in __init_subclass__
+    _as_declarative(cls._sa_registry, cls, cls.__dict__)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 245, in _as_declarative
+    return _MapperConfig.setup_mapping(registry, cls, dict_, None, {})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 326, in setup_mapping
+    return _ClassScanMapperConfig(
+        registry, cls_, dict_, table, mapper_kw
+    )
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 573, in __init__
+    self._extract_mappable_attributes()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\decl_base.py", line 1530, in _extract_mappable_attributes
+    raise exc.InvalidRequestError(
+    ...<2 lines>...
+    )
+sqlalchemy.exc.InvalidRequestError: Attribute name 'metadata' is reserved when using the Declarative API.

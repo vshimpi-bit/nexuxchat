@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\main.py", line 12, in <module>
+    from database import create_tables
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\database.py", line 1, in <module>
+    from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\ext\asyncio\__init__.py", line 18, in <module>
+    from .scoping import async_scoped_session as async_scoped_session
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\ext\asyncio\scoping.py", line 24, in <module>
+    from .session import _AS
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\ext\asyncio\session.py", line 35, in <module>
+    from ...orm import close_all_sessions as _sync_close_all_sessions
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\__init__.py", line 21, in <module>
+    from . import mapper as mapperlib
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 50, in <module>
+    from . import loading
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\loading.py", line 42, in <module>
+    from .strategies import SelectInLoader
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\strategies.py", line 30, in <module>
+    from . import query
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 158, in <module>
+    class Query(
+    ...<3204 lines>...
+            return context
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 1875, in Query
+    @_generative
+     ^^^^^^^^^^^
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\sql\base.py", line 289, in _generative
+    decorated = _generative(fn)
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 304, in decorate
+    _exec_code_in_env(code, env, fn.__name__),
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Varad Shimpi\OneDrive\Desktop\problemstatement01\server\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 316, in _exec_code_in_env
+    exec(code, env)
+    ~~~~^^^^^^^^^^^
+  File "<string>", line 0, in <module>
+KeyboardInterrupt
+^C
